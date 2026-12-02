@@ -78541,6 +78541,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5031
 https://fmftp.net/api/stream/video/stream?type=movies&id=4883
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//aq4Pwv5Xeuvj6HZKtxyd23e6bE9.jpg",The Kings Man
 https://fmftp.net/api/stream/video/stream?type=movies&id=6476
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//kb52RUmcHnqmTdTsdIXfp7wNh4u.jpg",The LCD Soundsystem Holiday Special
+https://fmftp.net/api/stream/video/stream?type=movies&id=6153
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//aq4Pwv5Xeuvj6HZKtxyd23e6bE9.jpg",The Kings Man
 https://fmftp.net/api/stream/video/stream?type=movies&id=4394
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//tB9AGA5Q9qJp52fjavHJeXy6qU2.jpg",DRE7MS
@@ -78855,6 +78857,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=17207
 https://fmftp.net/api/stream/video/stream?type=movies&id=17206
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//bxP1plGJTyk7l8mVzbtziJGcXLI.jpg",Christmas With A Prince The Royal Baby
 https://fmftp.net/api/stream/video/stream?type=movies&id=5033
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//oapxWncDc5ztrge3ycpvaZIMcf3.jpg",Bull
+https://fmftp.net/api/stream/video/stream?type=movies&id=21478
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//oCymRm6FG62zrKnXiHHJvDgkYoA.jpg",Sooryavanshi
 https://fmftp.net/api/stream/video/stream?type=movies&id=17298
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//6pv6nTPKvbN9UvKXmTJEkaMNtVD.jpg",Paani Ch Madhaani
@@ -80305,6 +80309,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5613
 https://fmftp.net/api/stream/video/stream?type=movies&id=5440
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//mOFDiEJnnC0dH3SqRosYU1Ty7Rq.jpg",Deadly Passion
 https://fmftp.net/api/stream/video/stream?type=movies&id=5116
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//21ZN9btEetZH1WBY54baMofpJGH.jpg",Carter Family Reunion
+https://fmftp.net/api/stream/video/stream?type=movies&id=5004
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//fAPsKJDPc7JGJ7Wh9EgLaVYLmMW.jpg",Blind Ghost
 https://fmftp.net/api/stream/video/stream?type=movies&id=4929
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//u6a9SMX2JyXgRG1BzKPByukGXwx.jpg",A Guide To Gunfighters Of The Wild West
@@ -80741,6 +80747,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5147
 https://fmftp.net/api/stream/video/stream?type=movies&id=5931
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//3NQv8Hf6ZwFTHeHfDTvo19V3JJk.jpg",Im Not In Love
 https://fmftp.net/api/stream/video/stream?type=movies&id=5418
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//wkFyyZtWjfS2F8V14wLoVS7zQui.jpg",Governance - Tutto Ha Un Prezzo
+https://fmftp.net/api/stream/video/stream?type=movies&id=5326
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//dLn5uYX3tBt8KeNBpqx1Qxa0L1m.jpg",Cold Blooded Killers
 https://fmftp.net/api/stream/video/stream?type=movies&id=5045
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//nxxuWC32Y6TULj4VnVwMPUFLIpK.jpg",Seobok
@@ -81309,7 +81317,7 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5650
 https://fmftp.net/api/stream/video/stream?type=movies&id=5439
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//y3EoplS3g78FuFz8qzOptGinM3Y.jpg",It Was Always You
 https://fmftp.net/api/stream/video/stream?type=movies&id=5438
-#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//tPP9n6r5QrIKPnshnJqE7klptj2.jpg",Girl in the Basement
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//tPP9n6r5QrIKPnshnJqE7klptj2.jpg",Girl In The Basement
 https://fmftp.net/api/stream/video/stream?type=movies&id=5309
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//7e6s81zXN6YiM7AeFlZChITH4dc.jpg",Dolphin Island
 https://fmftp.net/api/stream/video/stream?type=movies&id=5156
@@ -82337,8 +82345,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=6259
 https://fmftp.net/api/stream/video/stream?type=movies&id=6251
 #EXTINF:-1,The Struggle II The Delimma
 https://fmftp.net/api/stream/video/stream?type=movies&id=6241
-#EXTINF:-1,The LCD Soundsystem Holiday Special
-https://fmftp.net/api/stream/video/stream?type=movies&id=6153
 #EXTINF:-1,The Critics Choice Super Awards
 https://fmftp.net/api/stream/video/stream?type=movies&id=6091
 #EXTINF:-1,The 63rd Annual Grammy Awards
@@ -82389,8 +82395,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5427
 https://fmftp.net/api/stream/video/stream?type=movies&id=5332
 #EXTINF:-1,Grace And Grit 2021
 https://fmftp.net/api/stream/video/stream?type=movies&id=5327
-#EXTINF:-1,Governance - Tutto Ha Un Prezzo
-https://fmftp.net/api/stream/video/stream?type=movies&id=5326
 #EXTINF:-1,Gaon Ki Garmi
 https://fmftp.net/api/stream/video/stream?type=movies&id=5297
 #EXTINF:-1,Edge Of The World 2021
@@ -82403,8 +82407,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=5034
 https://fmftp.net/api/stream/video/stream?type=movies&id=5019
 #EXTINF:-1,Celebrating America PBS NewsHour Presents
 https://fmftp.net/api/stream/video/stream?type=movies&id=5008
-#EXTINF:-1,Carter Family Reunion
-https://fmftp.net/api/stream/video/stream?type=movies&id=5004
 #EXTINF:-1,Calltime
 https://fmftp.net/api/stream/video/stream?type=movies&id=4991
 #EXTINF:-1,CNN Special Report The Cult Of QAnon
@@ -91371,6 +91373,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=16864
 https://fmftp.net/api/stream/video/stream?type=movies&id=10600
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//p9c1gzyX2I8pWMKIyUzYcVWO7ZY.jpg",0
 https://fmftp.net/api/stream/video/stream?type=movies&id=16805
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//3lVSTF51PqvVRYNl8nw6ZoWJ7jV.jpg",Yinz
+https://fmftp.net/api/stream/video/stream?type=movies&id=21477
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//9oK1xK1D0HTmtif74VbpaKCLhGw.jpg",Dead Men
 https://fmftp.net/api/stream/video/stream?type=movies&id=10772
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//utD20VNozhGw3zILsBnhNDrbJqz.jpg",Muse
@@ -91897,10 +91901,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=13701
 https://fmftp.net/api/stream/video/stream?type=movies&id=13601
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//afvi5tVi5S3Ux9faZaI32SmPRkj.jpg",Await Further Instructions
 https://fmftp.net/api/stream/video/stream?type=movies&id=10452
-#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//hXfwrs8g3pY4mmaO5WDAowWLqBg.jpg",Support The Girls
-https://fmftp.net/api/stream/video/stream?type=movies&id=13632
-#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//vdSSmzYKqViKH7mkQwgOVSALrOO.jpg",Little Italy
-https://fmftp.net/api/stream/video/stream?type=movies&id=13561
 #EXTINF:-1,1991 3D Beauty And The Beast
 http://103.225.94.27/Infobase/hdd-1/3D/1991%203D%20Beauty%20And%20The%20Beast.mp4
 #EXTINF:-1,2003 3D Avatar
@@ -104669,6 +104669,10 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/Wild.Strawberries.1957.720p.Blu
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Willow%20(1988)%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mp4
 #EXTINF:-1,Yojimbo.1961.480p.BluRay.x264.400MB-
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Yojimbo.1961.480p.BluRay.x264.400MB-.mp4
+#EXTINF:-1,Clayface (2026) English 1080p WEBRip x264 [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Clayface%20(2026)%20English%201080p%20WEBRip%20x264%20%5bDDN%5d.mp4
+#EXTINF:-1,Whalefall (2026) English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Whalefall%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,A Dogs Perfect Christmas (2026) 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/nov26/A%20Dogs%20Perfect%20Christmas%20(2026)%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,A Ghost At Gilmore House (2027) 1080p WEBRip x264 ESub [DDN]
@@ -105083,6 +105087,20 @@ http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/The%20Mentalist%20s2(20
 http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/The%20Mentalist%20s2(2008)/The%20Mentalist%20S02E22%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,The Mentalist S02E23 720p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/The%20Mentalist%20s2(2008)/The%20Mentalist%20S02E23%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E01 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E01%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E02 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E02%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E03 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E03%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E04 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E04%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E05 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E05%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E06 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E06%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Trinity S01E07 Hindi English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/dec26/Trinity%20(2026)/Trinity%20S01E07%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Blade Runner S01E01 Hindi English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20Drama%20.5/nov26/Blade%20Runner%202099%20(2026)/Blade%20Runner%20S01E01%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Blade Runner S01E02 Hindi English 1080p WEBRip x264 ESub [DDN]
@@ -105331,6 +105349,48 @@ http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Chumbak/Chumbak%20S01E06%
 http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Chumbak/Chumbak%20S01E07%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Chumbak S01E08 Hindi 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Chumbak/Chumbak%20S01E08%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E01 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E01%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E02 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E02%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E03 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E03%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E04 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E04%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E05 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E05%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E06 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E06%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E07 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E07%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E08 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E08%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E09 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E09%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E10 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E10%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E11 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E11%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E12 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E12%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E13 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E13%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E14 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E14%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Bigg Boss S20E15 Hindi 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Bigg%20Boss%20(2026)/Bigg%20Boss%20S20E15%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E01 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E01%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E02 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E02%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E03 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E03%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E04 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E04%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E05 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E05%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Melbourne Mates S01E06 Hindi Telugu 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Dec26/Melbourne%20Mates%20(2026)/Melbourne%20Mates%20S01E06%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Khatron Ke Khiladi S15E01 Hindi 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/hindi%20drama%20.5/Fear%20Factor%20Khatron%20Ke%20Khiladi%20(2008)/Khatron%20Ke%20Khiladi%20S15E01%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Khatron Ke Khiladi S15E02 Hindi 1080p WEBRip x264 ESub [DDN]
@@ -112903,10 +112963,6 @@ http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Tita
 http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E03.1080p.HEVC.x265-MeGusta/Titans.S02E03.1080p.HEVC.x265-MeGusta.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E04.1080p.HEVC.x265-MeGusta/Titans.S02E04.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E04.1080p.HEVC.x265-MeGusta
 http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E04.1080p.HEVC.x265-MeGusta/Titans.S02E04.1080p.HEVC.x265-MeGusta.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E05.1080p.HEVC.x265-MeGusta/Titans.S02E05.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E05.1080p.HEVC.x265-MeGusta
-http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E05.1080p.HEVC.x265-MeGusta/Titans.S02E05.1080p.HEVC.x265-MeGusta.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E06.1080p.HEVC.x265-MeGusta/Titans.S02E06.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E06.1080p.HEVC.x265-MeGusta
-http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E06.1080p.HEVC.x265-MeGusta/Titans.S02E06.1080p.HEVC.x265-MeGusta.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E07.1080p.HEVC.x265-MeGusta/Titans.S02E07.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E07.1080p.HEVC.x265-MeGusta
 http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E07.1080p.HEVC.x265-MeGusta/Titans.S02E07.1080p.HEVC.x265-MeGusta.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E08.1080p.HEVC.x265-MeGusta/Titans.S02E08.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E08.1080p.HEVC.x265-MeGusta
@@ -113311,14 +113367,6 @@ http://103.203.93.6/Gaulywood%20(Franch)/2001/Kiss%20Of%20The%20Dragon/Kiss%20Of
 http://103.203.93.6/Gaulywood%20(Franch)/2001/Le%20Pornographe/Le%20Pornographe%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2001/The%20Piano%20Teacher/gNHKYQnP1RnqEhkivHJzBPb4MOP.jpg",The Piano Teacher
 http://103.203.93.6/Gaulywood%20(Franch)/2001/The%20Piano%20Teacher/The%20Piano%20Teacher%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/He%20Loves%20Me,He%20Loves%20Me%20Not/bOYxfBzzjifw3jV1AEcoOS78P0h.jpg",He%20Loves%20Me%20Not/bOYxfBzzjifw3jV1AEcoOS78P0h.jpg",He Loves Me,He Loves Me Not
-http://103.203.93.6/Gaulywood%20(Franch)/2002/He%20Loves%20Me,He%20Loves%20Me%20Not/He%20Loves%20Me,He%20Loves%20Me%20Not%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Les%20diables/xSfnS9FpBS3dmA77sFnGlDkj8i6.jpg",Les diables
-http://103.203.93.6/Gaulywood%20(Franch)/2002/Les%20diables/Les%20diables%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Man%20on%20the%20Train/3kTwyqTqG0mCjutDymC7HJyYoZB.jpg",Man on the Train
-http://103.203.93.6/Gaulywood%20(Franch)/2002/Man%20on%20the%20Train/Man%20on%20the%20Train%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Monsieur%20Batignole/8K9x7kTqJigbb2Zw5wFaehkyuY0.jpg",Monsieur Batignole
-http://103.203.93.6/Gaulywood%20(Franch)/2002/Monsieur%20Batignole/Monsieur%20Batignole%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Secret%20Things/7bmY9NI7IcMKpkTNeDVyUoFX09l.jpg",Secret Things
 http://103.203.93.6/Gaulywood%20(Franch)/2002/Secret%20Things/Secret%20Things%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Talk%20To%20Her/ePERgbqEI1sYTzSVIHDYD9MJ1IS.jpg",Talk To Her
@@ -113507,12 +113555,6 @@ http://103.203.93.6/Gaulywood%20(Franch)/2007/Yosemite/Yosemite%20.mp4
 http://103.203.93.6/Gaulywood%20(Franch)/2007/You%20Will%20Be%20Mine/You%20Will%20Be%20Mine%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2007/Youth/MV5BMjI2OTk5MzYyMl5BMl5BanBnXkFtZTgwMzY1MjE3NjE@._V1_FMjpg_UX1000_.jpg",Youth
 http://103.203.93.6/Gaulywood%20(Franch)/2007/Youth/Youth%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Anything%20for%20Her/e8iom9xZi9bE2nN2TTYp3efyqvj.jpg",Anything for Her
-http://103.203.93.6/Gaulywood%20(Franch)/2008/Anything%20for%20Her/Anything%20for%20Her%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Female%20Agents/drOSLa0lNoitjRyku7wBgf6bNyu.jpg",Female Agents
-http://103.203.93.6/Gaulywood%20(Franch)/2008/Female%20Agents/Female%20Agents%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/JCVD/8fdLq1X9n770THGtGDx2e74ETvE.jpg",JCVD
-http://103.203.93.6/Gaulywood%20(Franch)/2008/JCVD/JCVD%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Mesrine%20Part%201-Killer%20Instinct/zCyuiyIhbhgEOZde81qTgXbO0pw.jpg",Mesrine Part 1-Killer Instinct
 http://103.203.93.6/Gaulywood%20(Franch)/2008/Mesrine%20Part%201-Killer%20Instinct/Mesrine%20Part%201-Killer%20Instinct%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Under%20the%20Sand/MV5BMTQ2OTUxMTA3NF5BMl5BanBnXkFtZTYwNTYwNzk4._V1_.jpg",Under the Sand
@@ -113695,8 +113737,6 @@ http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Assistant/The%20Assistant%20
 http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Brand%20New%20Testament/The%20Brand%20New%20Testament%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Corpse%20Of%20Anna%20Fritz/A4FBEaJsdu5n4srYJyCI7v32lLY.jpg",The Corpse Of Anna Fritz
 http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Corpse%20Of%20Anna%20Fritz/The%20Corpse%20Of%20Anna%20Fritz%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Cradle%20Of%20Shadows/wrhadJO8T3h0MaG9o8SZLqzIwy.jpg",The Cradle Of Shadows
-http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Cradle%20Of%20Shadows/The%20Cradle%20Of%20Shadows%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Crew/jBCzYQGD8Ffy9ciKDXlImhzgWPX.jpg",The Crew
 http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Crew/The%20Crew%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Student%20And%20Mister%20Henri/vcwKqfw1bQeDz4tS96ca1mHZqLV.jpg",The Student And Mister Henri
@@ -113893,16 +113933,6 @@ http://103.203.93.6/Gaulywood%20(Franch)/2017/Bonne%20Pomme/Bonne%20Pomme%20.mp4
 http://103.203.93.6/Gaulywood%20(Franch)/2017/Boule%20Et%20Bill%202/Boule%20Et%20Bill%202%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Carbone/gbFYXClD52Axdvo5h9XRVLDsBY.jpg",Carbone
 http://103.203.93.6/Gaulywood%20(Franch)/2017/Carbone/Carbone%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Chez%20Nous/jIkWIuzubpNGv98uwuarltTF7rJ.jpg",Chez Nous
-http://103.203.93.6/Gaulywood%20(Franch)/2017/Chez%20Nous/Chez%20Nous%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Circus%20Kane/vJVF3Voz6LbJeMlLl6O4m8CjNhb.jpg",Circus Kane
-http://103.203.93.6/Gaulywood%20(Franch)/2017/Circus%20Kane/Circus%20Kane%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Colo/mYFWQpRZZLLfsjV7rTj102CGPlH.jpg",Colo
-http://103.203.93.6/Gaulywood%20(Franch)/2017/Colo/Colo%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Corporate/xb2xMfTTLZZibl7gqx29QzFxBYp.jpg",Corporate
-http://103.203.93.6/Gaulywood%20(Franch)/2017/Corporate/Corporate%20.mp4
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Django/snZ8Blip3oKY5V19tWded4eoYA0.jpg",Django
-http://103.203.93.6/Gaulywood%20(Franch)/2017/Django/Django%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Dode%20Hoek/weEzhYAyNFxSgGX32q0pScw8YP2.jpg",Dode Hoek
 http://103.203.93.6/Gaulywood%20(Franch)/2017/Dode%20Hoek/Dode%20Hoek%20.mp4
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Father%20And%20Guns%202/xkJ3FbnGQyOT3rKHtWbQLdQEmYs.jpg",Father And Guns 2
@@ -114093,10 +114123,6 @@ http://103.203.93.6/Gaulywood%20(Franch)/2023/Cat.Person.2023.1080p.WEBRip.x264.
 http://103.203.93.6/Gaulywood%20(Franch)/2023/Fatum.2023.1080p.BluRay.x264.6CH-/Fatum.2023.1080p.BluRay.x264.6CH-.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/How.To.Have.Sex.2023.1080p.WEBRip.x264.AAC-/how-to-have-sex.jpg",How.To.Have.Sex.2023.1080p.WEBRip.x264.AAC-
 http://103.203.93.6/Gaulywood%20(Franch)/2023/How.To.Have.Sex.2023.1080p.WEBRip.x264.AAC-/How.To.Have.Sex.2023.1080p.WEBRip.x264.AAC-.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-/MV5BMDMxYzA0OWQtYmEyYi00NDdkLTg2MmQtYzQ3YjMxOTcxZGI5XkEyXkFqcGdeQXVyOTM5NzYzNTU@._V1_FMjpg_UX1000_.jpg",Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-
-http://103.203.93.6/Gaulywood%20(Franch)/2023/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Irati.2022.1080p.BluRay.x264.6CH-/MV5BNjVhM2Y2NmMtOGQ3ZS00ZTBkLThjNmItYzFmYzE1ZTViNDNlXkEyXkFqcGdeQXVyNzA2MDE5NDg@._V1_.jpg",Irati.2022.1080p.BluRay.x264.6CH-
-http://103.203.93.6/Gaulywood%20(Franch)/2023/Irati.2022.1080p.BluRay.x264.6CH-/Irati.2022.1080p.BluRay.x264.6CH-.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Jeanne.Du.Barry.2023.1080p.BluRay.x264.AAC5.1/MV5BNDEyOGMwOTYtMGI4Ni00NWExLWE1ZmItMjViZDBmMTdhNDA2XkEyXkFqcGdeQXVyNjkyNzI2MTQ@._V1_QL75_UY281_CR18,0,190,281_.jpg",0,190,281_.jpg",Jeanne.Du.Barry.2023.1080p.BluRay.x264.AAC5.1]
 http://103.203.93.6/Gaulywood%20(Franch)/2023/Jeanne.Du.Barry.2023.1080p.BluRay.x264.AAC5.1/Jeanne.Du.Barry.2023.1080p.BluRay.x264.AAC5.1%5d.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Retribution.2023.1080p.WEB-DL.x264.6CH/oUmmY7QWWn7OhKlcPOnirHJpP1F.jpg",Retribution.2023.1080p.WEB-DL.x264.6CH
@@ -114277,10 +114303,6 @@ http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%
 http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Gehra%20Safed%20EP-10/Dark%207%20White-Gehra%20Safed%20EP-10.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Izzat%20Aur%20Hard%20On%20EP-9/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Izzat Aur Hard On EP-9
 http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Izzat%20Aur%20Hard%20On%20EP-9/Dark%207%20White-Izzat%20Aur%20Hard%20On%20EP-9.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Nothing%20In%20Common%20EP-5/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Nothing In Common EP-5
-http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Nothing%20In%20Common%20EP-5/Dark%207%20White-Nothing%20In%20Common%20EP-5.mkv
-#EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Politics%20Aur%20Porn%20EP-2/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Politics Aur Porn EP-2
-http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Politics%20Aur%20Porn%20EP-2/Dark%207%20White-Politics%20Aur%20Porn%20EP-2.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Rajneeti%20Aur%20Sexneeti%20EP-7/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Rajneeti Aur Sexneeti EP-7
 http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Rajneeti%20Aur%20Sexneeti%20EP-7/Dark%207%20White-Rajneeti%20Aur%20Sexneeti%20EP-7.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Real%20Love%20Aur%20Real%20Fuck%20EP-4/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Real Love Aur Real Fuck EP-4
@@ -117999,6 +118021,8 @@ http://103.203.93.6/Kollywood%20(Tamil)/2026/Aadu-3.2026.Dual.720p.HEVC/Aadu-3.2
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Aasha.2026.Dual.720p/Aasha.2026.Dual.720p.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Achyuta.Avataaram.2026.Dual.720p.HEVC/pH5QDBV55imyvC31MMdxTtHUT6t-185x278.jpg",Achyuta.Avataaram.2026.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Achyuta.Avataaram.2026.Dual.720p.HEVC/Achyuta.Avataaram.2026.Dual.720p.HEVC.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Adarsha.Kutumbam.House.No.47-AK47.2026.720p.DS4K.WEB-DL.Hindi-Telugu.ESub.x265/uLTNwemzrfMq1Y1v7HYurfCj4XC-185x278.jpg",Adarsha.Kutumbam.House.No.47-AK47.2026.720p.DS4K.WEB-DL.Hindi-Telugu.ESub.x265
+http://103.203.93.6/Kollywood%20(Tamil)/2026/Adarsha.Kutumbam.House.No.47-AK47.2026.720p.DS4K.WEB-DL.Hindi-Telugu.ESub.x265/Adarsha.Kutumbam.House.No.47-AK47.2026.720p.DS4K.WEB-DL.Hindi-Telugu.ESub.x265.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Akhanda.2.2025.Dual.720p.HEVC/iZkEt5EjNkk0wdQvdWZrw2hSjs5-185x278.jpg",Akhanda.2.2025.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Akhanda.2.2025.Dual.720p.HEVC/Akhanda.2.2025.Dual.720p.HEVC.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Anaganaga%20(2025)%20Dual%20720p%20HEVC/ep3Bhk34epfWY1LrRfyqZli07Cl-185x278.jpg",Anaganaga (2025) Dual 720p HEVC
@@ -118147,6 +118171,8 @@ http://103.203.93.6/Kollywood%20(Tamil)/2026/Gandhi%20Talks%20(2026)%20WEB-DL%20
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Gandhi.Talks.2026.HDTC.Hindi-Clean.720p/Gandhi.Talks.2026.HDTC.Hindi-Clean.720p.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Gangster..2024.Dual.720p.HEVC/7GwwUvGxa0dA99odXsPYtkK4czX-185x278.jpg",Gangster..2024.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Gangster..2024.Dual.720p.HEVC/Gangster..2024.Dual.720p.HEVC.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Garividi.Lakshmi.2026.720p.WEB-DL.Hindi-Telugu.ESub.x265/qhZ01fVnKZ39zSboOgHWZ648wxa-185x278.jpg",Garividi.Lakshmi.2026.720p.WEB-DL.Hindi-Telugu.ESub.x265
+http://103.203.93.6/Kollywood%20(Tamil)/2026/Garividi.Lakshmi.2026.720p.WEB-DL.Hindi-Telugu.ESub.x265/Garividi.Lakshmi.2026.720p.WEB-DL.Hindi-Telugu.ESub.x265.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Gatta.Kusthi-2.2026.Dual.720p.HEVC/pF9lxwYiSORwKUOVm74i7IqtsnT-185x278.jpg",Gatta.Kusthi-2.2026.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Gatta.Kusthi-2.2026.Dual.720p.HEVC/Gatta.Kusthi-2.2026.Dual.720p.HEVC.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Godari.Gattupaina.2026.Dual.720p.HEVC/jVENga0uWeOM3vc7KtLhieBwNRy-185x278.jpg",Godari.Gattupaina.2026.Dual.720p.HEVC
@@ -118329,6 +118355,8 @@ http://103.203.93.6/Kollywood%20(Tamil)/2026/Not%20All%20Movies%20Are%20the%20Sa
 http://103.203.93.6/Kollywood%20(Tamil)/2026/O.M-Operation.Mole.2026.720p.HEVC.V2-HDTC.Hindi/O.M-Operation.Mole.2026.720p.HEVC.V2-HDTC.Hindi.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/OTHERS.2025.Dual.720p.HEVC/2rdDxephzH5bpp3Z5aKf55evRbA-185x278.jpg",OTHERS.2025.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/OTHERS.2025.Dual.720p.HEVC/OTHERS.2025.Dual.720p.HEVC.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Oh%20My%20Ghost%20(2022)%20(Hindi%20+%20Tamil)%20Dual%20Audio%20UnCut%20South%20Movie%20HEVC%20720p/wUXuC4hZYm88dkaTJZDDgCJTA0Y-185x278.jpg",Oh My Ghost (2022) (Hindi Tamil) Dual Audio UnCut South Movie HEVC 720p
+http://103.203.93.6/Kollywood%20(Tamil)/2026/Oh%20My%20Ghost%20(2022)%20(Hindi%20+%20Tamil)%20Dual%20Audio%20UnCut%20South%20Movie%20HEVC%20720p/Oh%20My%20Ghost%20(2022)%20(Hindi%20+%20Tamil)%20Dual%20Audio%20UnCut%20South%20Movie%20HEVC%20720p.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Oh.Sukumari.2026.Dual.720p.HEVC/jTJ7ML9wtt4AGaJHCNxFqwU4MJI-185x278.jpg",Oh.Sukumari.2026.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Oh.Sukumari.2026.Dual.720p.HEVC/Oh.Sukumari.2026.Dual.720p.HEVC.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/One.Not.Five.Minuttess.2024.Dual.720p.HEVC/c4U7GfLmLtVxnZbweoSVza9VxBn-185x278.jpg",One.Not.Five.Minuttess.2024.Dual.720p.HEVC
@@ -118413,6 +118441,8 @@ http://103.203.93.6/Kollywood%20(Tamil)/2026/Sarvam.Maya.2025.Dual.720p.HEVC/Sar
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Satan%20-%20The%20Dark%20(2026)%20Dual%20720p%20HEVC/Satan%20-%20The%20Dark%20(2026)%20Dual%20720p%20HEVC.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Sattendru.Maarudhu.Vaanilai.2026.Dual.720p.HEVC/aHwiypD3b2Ey9CkisGtrkieFHIh-185x278.jpg",Sattendru.Maarudhu.Vaanilai.2026.Dual.720p.HEVC
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Sattendru.Maarudhu.Vaanilai.2026.Dual.720p.HEVC/Sattendru.Maarudhu.Vaanilai.2026.Dual.720p.HEVC.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Scene%20(2026)%20Tamil%20HC%20HDRip%20720p%20HEVC/kfc4w3OX8QsFm8f9MPUdmGheNl3-185x278.jpg",Scene (2026) Tamil HC HDRip 720p HEVC
+http://103.203.93.6/Kollywood%20(Tamil)/2026/Scene%20(2026)%20Tamil%20HC%20HDRip%20720p%20HEVC/Scene%20(2026)%20Tamil%20HC%20HDRip%20720p%20HEVC.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Scene.2026.720p.HDTC.Tamil.Clean.x264/kfc4w3OX8QsFm8f9MPUdmGheNl3-185x278.jpg",Scene.2026.720p.HDTC.Tamil.Clean.x264
 http://103.203.93.6/Kollywood%20(Tamil)/2026/Scene.2026.720p.HDTC.Tamil.Clean.x264/Scene.2026.720p.HDTC.Tamil.Clean.x264.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.6/Kollywood%20(Tamil)/2026/Secret.2025.Dual.720p.HEVC/dDv1DD8Ux8eO8rhdTXVOciC6QwK-185x278.jpg",Secret.2025.Dual.720p.HEVC
@@ -118923,3 +118953,41 @@ http://103.203.93.18/Satyajit%20Ray%20Films(All%20Movie)/MIXT/The.Home.and.the.W
 http://103.203.93.18/Satyajit%20Ray%20Films(All%20Movie)/MIXT/The.Music.Room.1958.720p.BluRay.x264.750M/The.Music.Room.1958.720p.BluRay.x264.750M.mkv
 #EXTINF:-1 tvg-logo="http://103.203.93.18/Satyajit%20Ray%20Films(All%20Movie)/MIXT/The.Stranger.1991.SD/uNYlRzs8PBGCvJO5O9NO3Hx7L3x.jpg",The.Stranger.1991.SD
 http://103.203.93.18/Satyajit%20Ray%20Films(All%20Movie)/MIXT/The.Stranger.1991.SD/The.Stranger.1991.SD.avi
+#EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E05.1080p.HEVC.x265-MeGusta/Titans.S02E05.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E05.1080p.HEVC.x265-MeGusta
+http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E05.1080p.HEVC.x265-MeGusta/Titans.S02E05.1080p.HEVC.x265-MeGusta.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E06.1080p.HEVC.x265-MeGusta/Titans.S02E06.1080p.HEVC.x265-MeGusta-poster.jpg",Titans.S02E06.1080p.HEVC.x265-MeGusta
+http://103.203.93.6/English%20Movie%20Series/Titans%20S02%202019%20Complete/Titans.S02E06.1080p.HEVC.x265-MeGusta/Titans.S02E06.1080p.HEVC.x265-MeGusta.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/He%20Loves%20Me,He%20Loves%20Me%20Not/bOYxfBzzjifw3jV1AEcoOS78P0h.jpg",He%20Loves%20Me%20Not/bOYxfBzzjifw3jV1AEcoOS78P0h.jpg",He Loves Me,He Loves Me Not
+http://103.203.93.6/Gaulywood%20(Franch)/2002/He%20Loves%20Me,He%20Loves%20Me%20Not/He%20Loves%20Me,He%20Loves%20Me%20Not%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Les%20diables/xSfnS9FpBS3dmA77sFnGlDkj8i6.jpg",Les diables
+http://103.203.93.6/Gaulywood%20(Franch)/2002/Les%20diables/Les%20diables%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Man%20on%20the%20Train/3kTwyqTqG0mCjutDymC7HJyYoZB.jpg",Man on the Train
+http://103.203.93.6/Gaulywood%20(Franch)/2002/Man%20on%20the%20Train/Man%20on%20the%20Train%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2002/Monsieur%20Batignole/8K9x7kTqJigbb2Zw5wFaehkyuY0.jpg",Monsieur Batignole
+http://103.203.93.6/Gaulywood%20(Franch)/2002/Monsieur%20Batignole/Monsieur%20Batignole%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Anything%20for%20Her/e8iom9xZi9bE2nN2TTYp3efyqvj.jpg",Anything for Her
+http://103.203.93.6/Gaulywood%20(Franch)/2008/Anything%20for%20Her/Anything%20for%20Her%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/Female%20Agents/drOSLa0lNoitjRyku7wBgf6bNyu.jpg",Female Agents
+http://103.203.93.6/Gaulywood%20(Franch)/2008/Female%20Agents/Female%20Agents%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2008/JCVD/8fdLq1X9n770THGtGDx2e74ETvE.jpg",JCVD
+http://103.203.93.6/Gaulywood%20(Franch)/2008/JCVD/JCVD%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Cradle%20Of%20Shadows/wrhadJO8T3h0MaG9o8SZLqzIwy.jpg",The Cradle Of Shadows
+http://103.203.93.6/Gaulywood%20(Franch)/2015/The%20Cradle%20Of%20Shadows/The%20Cradle%20Of%20Shadows%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Chez%20Nous/jIkWIuzubpNGv98uwuarltTF7rJ.jpg",Chez Nous
+http://103.203.93.6/Gaulywood%20(Franch)/2017/Chez%20Nous/Chez%20Nous%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Circus%20Kane/vJVF3Voz6LbJeMlLl6O4m8CjNhb.jpg",Circus Kane
+http://103.203.93.6/Gaulywood%20(Franch)/2017/Circus%20Kane/Circus%20Kane%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Colo/mYFWQpRZZLLfsjV7rTj102CGPlH.jpg",Colo
+http://103.203.93.6/Gaulywood%20(Franch)/2017/Colo/Colo%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Corporate/xb2xMfTTLZZibl7gqx29QzFxBYp.jpg",Corporate
+http://103.203.93.6/Gaulywood%20(Franch)/2017/Corporate/Corporate%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2017/Django/snZ8Blip3oKY5V19tWded4eoYA0.jpg",Django
+http://103.203.93.6/Gaulywood%20(Franch)/2017/Django/Django%20.mp4
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-/MV5BMDMxYzA0OWQtYmEyYi00NDdkLTg2MmQtYzQ3YjMxOTcxZGI5XkEyXkFqcGdeQXVyOTM5NzYzNTU@._V1_FMjpg_UX1000_.jpg",Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-
+http://103.203.93.6/Gaulywood%20(Franch)/2023/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-/Inshallah.A.Boy.2023.10801p.WEBRip.x264.AAC-.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Gaulywood%20(Franch)/2023/Irati.2022.1080p.BluRay.x264.6CH-/MV5BNjVhM2Y2NmMtOGQ3ZS00ZTBkLThjNmItYzFmYzE1ZTViNDNlXkEyXkFqcGdeQXVyNzA2MDE5NDg@._V1_.jpg",Irati.2022.1080p.BluRay.x264.6CH-
+http://103.203.93.6/Gaulywood%20(Franch)/2023/Irati.2022.1080p.BluRay.x264.6CH-/Irati.2022.1080p.BluRay.x264.6CH-.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Nothing%20In%20Common%20EP-5/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Nothing In Common EP-5
+http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Nothing%20In%20Common%20EP-5/Dark%207%20White-Nothing%20In%20Common%20EP-5.mkv
+#EXTINF:-1 tvg-logo="http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Politics%20Aur%20Porn%20EP-2/MV5BOTM3YmE3NmYtMjYzMy00Y2Y4LTk3NzMtZGNiYzIzODhjZGQ5XkEyXkFqcGdeQXVyMTIzMzg0MTM2._V1_FMjpg_UX1000_.jpg",Dark 7 White-Politics Aur Porn EP-2
+http://103.203.93.6/Hindi%20Movie%20Series/Dark%207%20White%20(%202020%20)/Dark%207%20White-Politics%20Aur%20Porn%20EP-2/Dark%207%20White-Politics%20Aur%20Porn%20EP-2.mkv
