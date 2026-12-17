@@ -89623,6 +89623,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=721
 https://fmftp.net/api/stream/video/stream?type=movies&id=6872
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//pB0eOZRnUlyfcvmaKXhbdStV4CO.jpg",Geek And You Shall Find
 https://fmftp.net/api/stream/video/stream?type=movies&id=6734
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",Teen Titans Go! Vs. Teen Titans
+https://fmftp.net/api/stream/video/stream?type=movies&id=23131
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//rA5bdwbzEAKfvjHRzza6Q3r0otq.jpg",LEGO DC Batman Family Matters
 https://fmftp.net/api/stream/video/stream?type=movies&id=6813
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//n6HGrhMvhq6tYJV4nb2ktNZWXCn.jpg",Kadaram Kondan
@@ -91899,8 +91901,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=13594
 https://fmftp.net/api/stream/video/stream?type=movies&id=13564
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//3Y296xLDoTOsts35P3dGErBrZbL.jpg",Don't Leave Home
 https://fmftp.net/api/stream/video/stream?type=movies&id=13516
-#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//mG6MNa9fR6LIOaJhkJONflpGPvB.jpg",Danger One
-https://fmftp.net/api/stream/video/stream?type=movies&id=13508
 #EXTINF:-1,1991 3D Beauty And The Beast
 http://103.225.94.27/Infobase/hdd-1/3D/1991%203D%20Beauty%20And%20The%20Beast.mp4
 #EXTINF:-1,2003 3D Avatar
@@ -104669,6 +104669,10 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/Wild.Strawberries.1957.720p.Blu
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Willow%20(1988)%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mp4
 #EXTINF:-1,Yojimbo.1961.480p.BluRay.x264.400MB-
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Yojimbo.1961.480p.BluRay.x264.400MB-.mp4
+#EXTINF:-1,A Virada Ignicao Da Alma (2026) 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/A%20Virada%20Ignicao%20Da%20Alma%20(2026)%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Avengers Doomsday (2026) English 1080p HDTS x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Avengers%20Doomsday%20(2026)%20English%201080p%20HDTS%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Bad Day (2026) Hindi English 720p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Bad%20Day%20(2026)%20Hindi%20English%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Canine Royale (2026) English 1080p WEBRip x264 ESub [DDN]
@@ -104677,16 +104681,24 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Canine%20Royale%20(2026)%
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Clayface%20(2026)%20English%201080p%20WEBRip%20x264%20%5bDDN%5d.mp4
 #EXTINF:-1,Daniel (2026) English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Daniel%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Dune Part Three (2026) English 1080p HDTS x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Dune%20Part%20Three%20(2026)%20English%201080p%20HDTS%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Eddington (2025) Hindi English 1080p BluRay x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Eddington%20(2025)%20Hindi%20English%201080p%20BluRay%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Fall 2 Deadpoint (2026) Hindi English 720p BluRay x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Fall%202%20Deadpoint%20(2026)%20Hindi%20English%20720p%20BluRay%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Hope (2026) Hindi English 720p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Hope%20(2026)%20Hindi%20English%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,How To Make A Killing (2026) Hindi English 720p BluRay x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/How%20To%20Make%20A%20Killing%20(2026)%20Hindi%20English%20720p%20BluRay%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,I Play Rocky (2026) English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/I%20Play%20Rocky%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,In Waves (2026) French 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/In%20Waves%20(2026)%20French%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,In a Holidaze (2026) Hindi English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/In%20a%20Holidaze%20(2026)%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Jean-Michel Basquiat (2026) English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Jean-Michel%20Basquiat%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Klara And The Sun (2026) English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Klara%20And%20The%20Sun%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,My Crazy Feminist Girlfriend (2026) Hindi English 1080p WEBRip x264 ESub [DDN]
