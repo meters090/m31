@@ -72545,6 +72545,8 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=3059
 https://fmftp.net/api/stream/video/stream?type=movies&id=1478
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//1eKWqTHp4OgKdx1QX1O9LxKHr1M.jpg",Mortal Kombat Legends Cage Match
 https://fmftp.net/api/stream/video/stream?type=movies&id=426
+#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//xS7v3AAJYA4ZSUNUv11B0SM8qBE.jpg",15 Cameras
+https://fmftp.net/api/stream/video/stream?type=movies&id=23166
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//9eljOANAd6HafUDdmp3xnmkpnt8.jpg",Vimanam
 https://fmftp.net/api/stream/video/stream?type=movies&id=19728
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//l3VtG2LeHL0AGnDC8dsDwmPu5PK.jpg",Dhak Dhak
@@ -91899,8 +91901,6 @@ https://fmftp.net/api/stream/video/stream?type=movies&id=13486
 https://fmftp.net/api/stream/video/stream?type=movies&id=13655
 #EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//yXFkg7S6OBkuevT54Tm2XsJjKRa.jpg",Strange Nature
 https://fmftp.net/api/stream/video/stream?type=movies&id=13629
-#EXTINF:-1 tvg-logo="https://fmftp.net/content-images/movies/posters//1etEySwZQnBJpzgplgadPi5y4PL.jpg",Hold The Dark
-https://fmftp.net/api/stream/video/stream?type=movies&id=13539
 #EXTINF:-1,1991 3D Beauty And The Beast
 http://103.225.94.27/Infobase/hdd-1/3D/1991%203D%20Beauty%20And%20The%20Beast.mp4
 #EXTINF:-1,2003 3D Avatar
@@ -104669,6 +104669,8 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/Wild.Strawberries.1957.720p.Blu
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Willow%20(1988)%201080p%20BluRay%20x265%20HEVC%2010bit%20AAC%205.1%20ESub-PSA.mp4
 #EXTINF:-1,Yojimbo.1961.480p.BluRay.x264.400MB-
 http://103.225.94.27/Infobase/hdd-5/English%20.5/Yojimbo.1961.480p.BluRay.x264.400MB-.mp4
+#EXTINF:-1,500 Miles (2026) 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/500%20Miles%20(2026)%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,A Virada Ignicao Da Alma (2026) 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/A%20Virada%20Ignicao%20Da%20Alma%20(2026)%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Avengers Doomsday (2026) English 1080p HDTS x264 ESub [DDN]
@@ -104707,6 +104709,8 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/My%20Crazy%20Feminist%20G
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Nazi%20Zombies%20(2025)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,One Year to Live, Buy a Man (2026) English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/One%20Year%20to%20Live,%20Buy%20a%20Man%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Paper Tiger (2026) English 1080p WEBRip x264 [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Paper%20Tiger%20(2026)%20English%201080p%20WEBRip%20x264%20%5bDDN%5d.mp4
 #EXTINF:-1,Proxies (2026) Hindi English 720p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Proxies%20(2026)%20Hindi%20English%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Secrets (2026) 1080p WEBRip x264 ESub [DDN]
@@ -104717,6 +104721,8 @@ http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/The%20Gallerist%20(2026)%
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/The%20Man%20with%20the%20Bag%20(2026)%20Hindi%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,The Night Driver (2026) English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/The%20Night%20Driver%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,The Only Living Pickpocket In New York (2026) English 1080p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/The%20Only%20Living%20Pickpocket%20In%20New%20York%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Trust Me Im A Doctor (2026) English 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/English%20.5/dec26/Trust%20Me%20Im%20A%20Doctor%20(2026)%20English%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,WWE Wrestlepalooza Perth (2026) Hindi English 1080p WEBRip x264 ESub [DDN]
@@ -106247,6 +106253,8 @@ http://103.225.94.27/Infobase/hdd-5/hindi%20dub.5/dec26/Mookuthi%20Amman-2%20(20
 http://103.225.94.27/Infobase/hdd-5/hindi%20dub.5/dec26/Orijinal%20(2026)%20Hindi%20Malayalam%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Scene (2026) Hindi Tamil 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/hindi%20dub.5/dec26/Scene%20(2026)%20Hindi%20Tamil%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
+#EXTINF:-1,Secret of Kalinga (2026) Hindi Malayalam 720p WEBRip x264 ESub [DDN]
+http://103.225.94.27/Infobase/hdd-5/hindi%20dub.5/dec26/Secret%20of%20Kalinga%20(2026)%20Hindi%20Malayalam%20720p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Summer Holidays (2026) Hindi Telugu 1080p WEBRip x264 ESub [DDN]
 http://103.225.94.27/Infobase/hdd-5/hindi%20dub.5/dec26/Summer%20Holidays%20(2026)%20Hindi%20Telugu%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4
 #EXTINF:-1,Swapnasundari (2026) Marathi 1080p WEBRip x264 ESub [DDN]
